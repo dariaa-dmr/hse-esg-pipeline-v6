@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"SPARK GEO Evidence row v1","type":"object",
+  "required":["spark_geo_evidence_id","provider","evidence_type","semantic_role_claim","evidence_status","evidence_reason"],
+  "properties":{
+    "spark_geo_evidence_id":{"type":"string","pattern":"^SGE_"},
+    "provider":{"const":"SPARK"},
+    "evidence_type":{"const":"SPARK_LEGAL_ADDRESS"},
+    "semantic_role_claim":{"const":"REGISTRATION"},
+    "evidence_status":{"enum":["ACCEPTED","DUPLICATE_REDUNDANT","REVIEW","UNMATCHED"]}
+  },"additionalProperties":true
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GEO Gate Summary v1",
+  "type": "object",
+  "required": [
+    "policy_id",
+    "mode",
+    "pipeline_gating",
+    "candidate_gate",
+    "companies",
+    "gate_rows",
+    "gate_status_counts",
+    "candidate_snapshot_rows",
+    "manual_queue_rows",
+    "auto_resolved_conflicts",
+    "auto_promoted_review",
+    "unknown_filled",
+    "manual_decisions_applied",
+    "final_fact_writes",
+    "network_calls",
+    "budibase_writes",
+    "routing_changes",
+    "approved_geo_outputs",
+    "description_inputs_emitted",
+    "unapproved_geo_exposed_to_description"
+  ],
+  "properties": {
+    "policy_id": {
+      "const": "GEO_CANDIDATE_GATE_ADJUDICATION_V1"
+    },
+    "mode": {
+      "const": "shadow"
+    },
+    "pipeline_gating": {
+      "const": false
+    },
+    "candidate_gate": {
+      "const": true
+    },
+    "auto_resolved_conflicts": {
+      "const": 0
+    },
+    "auto_promoted_review": {
+      "const": 0
+    },
+    "unknown_filled": {
+      "const": 0
+    },
+    "manual_decisions_applied": {
+      "const": 0
+    },
+    "final_fact_writes": {
+      "const": 0
+    },
+    "network_calls": {
+      "const": 0
+    },
+    "budibase_writes": {
+      "const": 0
+    },
+    "routing_changes": {
+      "const": 0
+    },
+    "approved_geo_outputs": {
+      "const": 0
+    },
+    "description_inputs_emitted": {
+      "const": 0
+    },
+    "unapproved_geo_exposed_to_description": {
+      "const": 0
+    }
+  },
+  "additionalProperties": true
+}

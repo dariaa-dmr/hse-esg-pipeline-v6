@@ -1,0 +1,28 @@
+{
+  "policy_id": "COMPANY_RESOLUTION_SHADOW_V1",
+  "mode": "shadow",
+  "gating": false,
+  "network_enabled": false,
+  "identifier_type": "INN",
+  "merge_key": ["identifier_type", "identifier_value"],
+  "allow_multi_label_same_identifier": true,
+  "merge_by_name_only": false,
+  "company_legal_status_affects_identity": false,
+  "company_legal_status_affects_routing": false,
+  "preferred_name": {
+    "verified_dadata_first": true,
+    "fallback_order": ["CompanyNameOfficial", "CompanyName"]
+  },
+  "rules": {
+    "invalid_identifier_outcome": "FAIL",
+    "evidence_inconsistent_outcome": "FAIL",
+    "dadata_success_missing_inn_outcome": "REVIEW",
+    "dadata_inn_mismatch_outcome": "REVIEW",
+    "verified_inn_outcome": "PASS",
+    "not_checked_outcome": "REVIEW",
+    "not_found_outcome": "REVIEW",
+    "provider_error_outcome": "REVIEW",
+    "dadata_name_difference_outcome": "REVIEW",
+    "source_name_variants_outcome": "REVIEW"
+  }
+}

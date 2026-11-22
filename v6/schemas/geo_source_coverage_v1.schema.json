@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoSourceCoverageV1",
+  "type": "object",
+  "required": [
+    "source_record_id",
+    "registration_coverage",
+    "headquarters_coverage",
+    "operation_coverage"
+  ],
+  "properties": {
+    "source_record_id": {
+      "type": "string"
+    },
+    "registration_coverage": {
+      "enum": [
+        "ASSERTED",
+        "UNKNOWN"
+      ]
+    },
+    "headquarters_coverage": {
+      "enum": [
+        "ASSERTED",
+        "UNKNOWN"
+      ]
+    },
+    "operation_coverage": {
+      "enum": [
+        "ASSERTED",
+        "UNKNOWN"
+      ]
+    },
+    "source_roles_all_same": {
+      "enum": [
+        "0",
+        "1"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

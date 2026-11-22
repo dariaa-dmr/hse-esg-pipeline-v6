@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GEO Adjudication Decision Template row v1",
+  "type": "object",
+  "required": [
+    "adjudication_queue_id",
+    "company_candidate_id",
+    "semantic_role",
+    "adjudication_action",
+    "selected_fact_candidate_ids_json",
+    "decision_reason",
+    "adjudicator",
+    "decision_timestamp",
+    "decision_source"
+  ],
+  "properties": {
+    "adjudication_queue_id": {
+      "type": "string",
+      "pattern": "^GADJ_"
+    },
+    "semantic_role": {
+      "enum": [
+        "REGISTRATION",
+        "HEADQUARTERS",
+        "OPERATION"
+      ]
+    },
+    "adjudication_action": {
+      "type": "string"
+    },
+    "selected_fact_candidate_ids_json": {
+      "type": "string"
+    },
+    "decision_reason": {
+      "type": "string"
+    },
+    "adjudicator": {
+      "type": "string"
+    },
+    "decision_timestamp": {
+      "type": "string"
+    },
+    "decision_source": {
+      "type": "string"
+    },
+    "candidate_preview_json": {
+      "type": "string"
+    },
+    "phase08_findings_preview_json": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

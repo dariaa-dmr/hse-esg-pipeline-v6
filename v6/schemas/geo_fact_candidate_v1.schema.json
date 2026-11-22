@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoFactCandidateV1",
+  "type": "object",
+  "required": ["geo_fact_candidate_id", "company_candidate_id", "semantic_role", "location_candidate_id", "candidate_status", "support_rule", "support_evidence_ids_json", "policy_id"],
+  "properties": {
+    "semantic_role": {"enum": ["REGISTRATION", "HEADQUARTERS", "OPERATION"]},
+    "candidate_status": {"enum": ["SUPPORTED", "SUPPORTED_REVIEW"]},
+    "support_rule": {"enum": ["SOURCE_ROLE_CLAIM", "DADATA_LEGAL_ADDRESS_DIRECT"]}
+  },
+  "additionalProperties": true
+}

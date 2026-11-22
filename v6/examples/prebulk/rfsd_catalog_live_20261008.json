@@ -1,0 +1,247 @@
+{
+  "contract": "RFSD_CATALOG_V1",
+  "discovery_provider": "irlspbru/RFSD",
+  "revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+  "partitions": [
+    {
+      "format": "parquet",
+      "sha256": "70c60a68973b81a504a86607137434800658a19129a265ec98920402a0bec501",
+      "size_bytes": 286156933,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2011/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2011,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690699+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "d87c8d34d8799c6315f95651722ea17c6829a6ef0d84c3966f23f0706719b2db",
+      "size_bytes": 366391239,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2012/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2012,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690732+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "32362cc07507347f583844b14978bc5c63b6aab1b702c598df1f332182166023",
+      "size_bytes": 452464560,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2013/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2013,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690739+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "2afcf4a77b9918eb8271e2811e24351928508e66de0ea09df29b1f9fc34d223c",
+      "size_bytes": 524049741,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2014/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2014,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690746+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "3880da77bedede1c610fa5d01f24ad8e1a9374cfef4d3f9661b18b4fd3dcb8a1",
+      "size_bytes": 543025302,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2015/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2015,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690750+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "d26ccad2bc0fb6af20a93367fa8b36a2cb5b7dd2d3939d24f80c9324a32ecedd",
+      "size_bytes": 554613885,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2016/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2016,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690754+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "8e6a506b0040ce1ff1c58f878f972ffbcaa371b34fddc898e928c3ede0417043",
+      "size_bytes": 556609925,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2017/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2017,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690757+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "5ad3c80caa998985711e2f0cccc081b68926287f06352c72f468a2aacc05e35b",
+      "size_bytes": 555291548,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2018/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2018,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690761+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "e0447bd56f3a01f208ff4cafe0328613986b42933405dbc0265fd5e49d432f3b",
+      "size_bytes": 584368545,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2019/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2019,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690764+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "19dfbc03b3cd969349050c5ec2b04da1738d9387e162f06894ebea13aef14560",
+      "size_bytes": 561484446,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2020/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2020,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690770+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "9c19741d3c85428e79d5f9eedd08aa0422fedfef6bdc0a1c02b70e4d735e6f7f",
+      "size_bytes": 547323604,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2021/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2021,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690773+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "c46ea7a8f7a6a39e14769684815d11c386546492e929d888f24b2fdf2016b3ab",
+      "size_bytes": 544123473,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2022/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2022,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690776+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "25bd0b729b95f66a172507d7f5c235423779c2eed09efd992e11478f4d492beb",
+      "size_bytes": 543814694,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2023/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2023,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690779+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "c1537cab18e957d77511de7ab924d17836d21f85383183175fd4d1753634ccd9",
+      "size_bytes": 545012309,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2024/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2024,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690784+00:00"
+      }
+    },
+    {
+      "format": "parquet",
+      "sha256": "e26b5f7b1e3739c3c16ef80d9141d78e9020f77b4f642da43690db7dcc8de84a",
+      "size_bytes": 533691331,
+      "download_url": "https://huggingface.co/datasets/irlspbru/RFSD/resolve/bde9b8b129a8be582b66de4e30ed79c9187a8515/RFSD/year=2025/part-0.parquet",
+      "metadata": {
+        "dataset_version": "3.1.0",
+        "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "input_unit": "THOUSAND_RUB",
+        "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md.",
+        "dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "partition_year": 2025,
+        "source_url": "https://huggingface.co/datasets/irlspbru/RFSD/tree/bde9b8b129a8be582b66de4e30ed79c9187a8515",
+        "retrieved_at": "2026-10-08T18:43:35.690786+00:00"
+      }
+    }
+  ]
+}

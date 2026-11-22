@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Verified Completion Gate row v2","type":"object",
+  "required":["geo_completion_decision_id","company_candidate_id","semantic_role","completion_status","verified_candidate_included","policy_id","support_evidence_contracts_json"],
+  "properties":{
+    "geo_completion_decision_id":{"type":"string","pattern":"^GCOMP_"},
+    "semantic_role":{"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "completion_status":{"enum":["VERIFIED_DADATA_ONLY","VERIFIED_SPARK_ONLY","VERIFIED_PROVIDER_AGREEMENT","VERIFIED_REGION_AGREEMENT_ADDRESS_REVIEW","VERIFIED_PROVIDER_CONFLICT","VERIFIED_PHASE09_CARRY_FORWARD","VERIFIED_SPARK_STRUCTURAL_OPERATION","VERIFIED_MULTI_SOURCE_OPERATION","MANUAL_VERIFICATION_REQUIRED","MANUAL_REVIEW_REQUIRED","MANUAL_ADJUDICATION_REQUIRED","PRESERVE_UNKNOWN"]},
+    "verified_candidate_included":{"enum":["0","1"]},
+    "policy_id":{"const":"SPARK_GEO_EVIDENCE_COMPLETION_V2"}
+  },"additionalProperties":true
+}

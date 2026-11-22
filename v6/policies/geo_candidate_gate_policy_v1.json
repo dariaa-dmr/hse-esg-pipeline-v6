@@ -1,0 +1,33 @@
+{
+  "policy_id": "GEO_CANDIDATE_GATE_ADJUDICATION_V1",
+  "mode": "shadow",
+  "gating": false,
+  "candidate_gate": true,
+  "network_enabled": false,
+  "budibase_writes": false,
+  "routing_changes": false,
+  "write_final_facts": false,
+  "unknown_is_preserved": true,
+  "auto_eligible_phase08_statuses": [
+    "RESOLVED"
+  ],
+  "manual_review_phase08_statuses": [
+    "REVIEW"
+  ],
+  "manual_adjudication_phase08_statuses": [
+    "CONFLICT"
+  ],
+  "auto_resolve_conflicts": false,
+  "auto_promote_review": false,
+  "auto_fill_unknown": false,
+  "allow_multiple_operation_candidates": true,
+  "manual_actions": [
+    "SELECT_CANDIDATE",
+    "KEEP_UNKNOWN",
+    "DEFER"
+  ],
+  "notes": "Phase09 gates Phase08 semantic candidates into a shadow candidate snapshot. It never creates approved/final GEO facts. REVIEW and CONFLICT require explicit manual decisions; blank decision templates do not change state. Candidate GEO is not exposed to descriptions; any future description stage must consume approved GEO facts only.",
+  "description_consumption_enabled": false,
+  "description_requires_approved_geo": true,
+  "approved_geo_output_enabled": false
+}

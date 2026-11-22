@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CompanyResolutionSummaryV1",
+  "type": "object",
+  "required": ["policy_id", "mode", "gating", "network_calls", "routing_changed", "input_rows", "source_links", "candidate_companies", "verification_status_counts", "shadow_outcomes"],
+  "properties": {
+    "policy_id": {"const": "COMPANY_RESOLUTION_SHADOW_V1"},
+    "mode": {"const": "shadow"},
+    "gating": {"const": false},
+    "network_calls": {"const": 0},
+    "routing_changed": {"const": false},
+    "input_rows": {"type": "integer", "minimum": 0},
+    "source_links": {"type": "integer", "minimum": 0},
+    "candidate_companies": {"type": "integer", "minimum": 0},
+    "verification_status_counts": {"type": "object"},
+    "shadow_outcomes": {"type": "object"}
+  },
+  "additionalProperties": true
+}

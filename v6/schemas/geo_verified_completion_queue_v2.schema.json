@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Verified Completion Queue row v2","type":"object",
+  "required":["geo_completion_queue_id","geo_completion_decision_id","company_candidate_id","semantic_role","required_action","queue_status","policy_id"],
+  "properties":{
+    "geo_completion_queue_id":{"type":"string","pattern":"^GVCQ2?_"},
+    "semantic_role":{"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "required_action":{"enum":["MANUAL_VERIFICATION","MANUAL_REVIEW","MANUAL_ADJUDICATION"]},
+    "queue_status":{"const":"OPEN"},
+    "policy_id":{"const":"SPARK_GEO_EVIDENCE_COMPLETION_V2"}
+  },"additionalProperties":true
+}

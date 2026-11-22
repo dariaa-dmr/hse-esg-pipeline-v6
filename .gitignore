@@ -1,0 +1,26 @@
+# Confidential local data and runtime
+/.venv/
+/.env*
+/runtime/
+/data/
+/validation/
+/reports/
+/backups/
+/node_modules/
+**/node_modules/
+**/dist/
+**/__pycache__/
+**/.pytest_cache/
+*.csv
+*.parquet
+*.sqlite
+*.db
+*.zip
+*.7z
+*.log
+*.pem
+*.key
+*.pfx
+*.p12
+*.xlsx
+*.xls

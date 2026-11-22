@@ -1,0 +1,41 @@
+{
+  "policy_id": "SPARK_GEO_EVIDENCE_COMPLETION_V2",
+  "mode": "shadow",
+  "gating": false,
+  "network_enabled": false,
+  "budibase_writes": false,
+  "routing_changes": false,
+  "write_final_facts": false,
+  "approved_geo_output_enabled": false,
+  "description_consumption_enabled": false,
+  "description_requires_approved_geo": true,
+  "exact_inn_match_required": true,
+  "accepted_extraction_statuses": [
+    "ok",
+    "success",
+    "succeeded"
+  ],
+  "spark_legal_address_supports_registration": true,
+  "spark_legal_address_supports_headquarters": false,
+  "spark_legal_address_supports_operation": false,
+  "spark_structural_operation_supports_registration": false,
+  "spark_structural_operation_supports_headquarters": false,
+  "spark_structural_operation_supports_operation": true,
+  "structural_allowed_okopf_codes": [
+    "30001",
+    "30002",
+    "30003",
+    "30004"
+  ],
+  "structural_same_legal_entity_required": true,
+  "structural_address_required": true,
+  "coordinates_create_role": false,
+  "source_record_auto_promotion": false,
+  "verified_provider_conflict_requires_manual": true,
+  "verified_region_agreement_may_reduce_to_region_precision": true,
+  "address_disagreement_auto_select_provider": false,
+  "unknown_is_preserved": true,
+  "operation_is_set_of_locations": true,
+  "one_completion_gate_per_phase09_role": true,
+  "notes": "V2 preserves the frozen V1 SPARK LegalAddress -> REGISTRATION contour and adds a separate typed CompanyStructure branch/subdivision -> OPERATION contour. Provider trust is source-level, but role capability is evidence-type-level. ExtendedReport LegalAddresses in the structural XML bundle are context/pairing only and are not projected by this contour. R1: any structural ERROR fails the stage with diagnostics preserved; WARNING/count mismatch/missing CommonTypes remain non-blocking. Every matched structural REVIEW observation is represented in the completion queue independently of accepted locations."
+}

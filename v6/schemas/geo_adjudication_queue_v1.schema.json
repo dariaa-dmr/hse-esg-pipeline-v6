@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GEO Adjudication Queue row v1",
+  "type": "object",
+  "required": [
+    "adjudication_queue_id",
+    "geo_gate_decision_id",
+    "company_candidate_id",
+    "semantic_role",
+    "phase08_resolution_status",
+    "required_action",
+    "queue_status",
+    "auto_resolution_allowed",
+    "policy_id"
+  ],
+  "properties": {
+    "adjudication_queue_id": {
+      "type": "string",
+      "pattern": "^GADJ_"
+    },
+    "geo_gate_decision_id": {
+      "type": "string",
+      "pattern": "^GGATE_"
+    },
+    "company_candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "semantic_role": {
+      "enum": [
+        "REGISTRATION",
+        "HEADQUARTERS",
+        "OPERATION"
+      ]
+    },
+    "phase08_resolution_status": {
+      "enum": [
+        "REVIEW",
+        "CONFLICT"
+      ]
+    },
+    "required_action": {
+      "enum": [
+        "MANUAL_REVIEW",
+        "MANUAL_ADJUDICATION"
+      ]
+    },
+    "queue_status": {
+      "const": "PENDING_MANUAL"
+    },
+    "auto_resolution_allowed": {
+      "const": "0"
+    },
+    "policy_id": {
+      "const": "GEO_CANDIDATE_GATE_ADJUDICATION_V1"
+    },
+    "candidate_preview_json": {
+      "type": "string"
+    },
+    "phase08_findings_preview_json": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

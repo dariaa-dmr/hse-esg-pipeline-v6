@@ -1,0 +1,18 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Approval Summary v2",
+  "type":"object",
+  "required":["policy_id","source_registry_version","completion_gate_rows","verified_candidate_rows","approved_shadow_fact_rows","unknown_preserved","final_fact_writes","budibase_writes","routing_changes","network_calls"],
+  "properties":{
+    "policy_id":{"const":"GEO_APPROVAL_POLICY_V2"},
+    "source_registry_version":{"const":"GEO_SOURCE_REGISTRY_V2"},
+    "final_fact_writes":{"const":0},
+    "budibase_writes":{"const":0},
+    "routing_changes":{"const":0},
+    "network_calls":{"const":0},
+    "unknown_filled":{"const":0},
+    "source_record_promotions":{"const":0},
+    "description_inputs_emitted":{"const":0}
+  },
+  "additionalProperties":true
+}

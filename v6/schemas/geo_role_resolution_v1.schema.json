@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoRoleResolutionV1",
+  "type": "object",
+  "required": ["company_candidate_id", "semantic_role", "resolution_status", "logical_location_count", "fact_candidate_count", "resolution_reason", "policy_id"],
+  "properties": {
+    "semantic_role": {"enum": ["REGISTRATION", "HEADQUARTERS", "OPERATION"]},
+    "resolution_status": {"enum": ["RESOLVED", "UNKNOWN", "REVIEW", "CONFLICT"]}
+  },
+  "additionalProperties": true
+}

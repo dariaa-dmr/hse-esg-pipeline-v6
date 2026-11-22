@@ -1,0 +1,6 @@
+{
+  "dataset_version": "3.1.0",
+  "expected_dataset_revision": "bde9b8b129a8be582b66de4e30ed79c9187a8515",
+  "input_unit": "THOUSAND_RUB",
+  "unit_evidence": "RFSD author use case at https://github.com/irlcode/RFSD/blob/c474c3e6af66e06f03eafa5e7cee55f751a825e6/use_cases/spatialization.md: To thousands of rubles, as the RFSD; scope pinned to reviewed release 3.1.0. See source_research/RFSD_spatialization_pinned.md."
+}

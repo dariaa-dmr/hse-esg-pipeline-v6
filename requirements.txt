@@ -1,0 +1,13 @@
+fastapi==0.143.0
+uvicorn==0.54.0
+httpx==0.28.1
+requests==2.34.2
+chardet==7.6.0
+jsonschema==4.26.0
+pyarrow==26.0.0
+pytest==9.1.1
+pytest-subtests==0.15.0
+
+cryptography==50.0.2
+cffi==2.1.1
+pycparser==3.0

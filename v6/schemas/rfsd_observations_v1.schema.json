@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "evidence_id",
+    "observation_key",
+    "inn",
+    "company_candidate_id",
+    "metric",
+    "entity_scope",
+    "reference_period",
+    "source",
+    "epistemic_status",
+    "status",
+    "reasons",
+    "value_rub",
+    "unit",
+    "input_unit",
+    "source_flags",
+    "raw_artifact_sha256",
+    "raw_row_number",
+    "dataset_version",
+    "dataset_revision",
+    "source_url",
+    "retrieved_at"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "RFSD_REVENUE_OBSERVATION_V1"
+    },
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^RFSD_[a-f0-9]{24}$"
+    },
+    "observation_key": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "inn": {
+      "type": "string",
+      "pattern": "^([0-9]{10}|[0-9]{12})$"
+    },
+    "company_candidate_id": {
+      "type": "string"
+    },
+    "metric": {
+      "const": "revenue"
+    },
+    "entity_scope": {
+      "const": "LEGAL_ENTITY_UNCONSOLIDATED"
+    },
+    "reference_period": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "source": {
+      "const": "RFSD"
+    },
+    "epistemic_status": {
+      "const": "SOURCE_REPORTED"
+    },
+    "status": {
+      "enum": [
+        "REVIEW",
+        "SOURCE_REPORTED_READY"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "value_rub": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "unit": {
+      "const": "RUB"
+    },
+    "input_unit": {
+      "enum": [
+        "RUB",
+        "THOUSAND_RUB"
+      ]
+    },
+    "source_flags": {
+      "type": "object"
+    },
+    "raw_artifact_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "raw_row_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "dataset_version": {
+      "type": "string"
+    },
+    "dataset_revision": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "retrieved_at": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

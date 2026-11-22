@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dadata shadow summary v1",
+  "type": "object",
+  "required": ["rows", "unique_inn", "provider_status_counts", "shadow_outcomes", "network_calls"],
+  "properties": {
+    "rows": {"type": "integer", "minimum": 0},
+    "unique_inn": {"type": "integer", "minimum": 0},
+    "provider_status_counts": {"type": "object"},
+    "shadow_outcomes": {"type": "object"},
+    "network_calls": {"const": 0}
+  },
+  "additionalProperties": true
+}

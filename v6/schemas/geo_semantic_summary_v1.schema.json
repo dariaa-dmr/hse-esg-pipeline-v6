@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoSemanticSummaryV1",
+  "type": "object",
+  "required": ["policy_id", "mode", "gating", "fact_candidates", "role_resolution_rows", "companies", "by_role", "forbidden_inference_counts"],
+  "additionalProperties": true
+}

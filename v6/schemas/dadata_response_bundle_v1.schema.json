@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dadata offline response bundle record v1",
+  "type": "object",
+  "required": ["inn"],
+  "properties": {
+    "inn": {"type": "string"},
+    "provider_status": {"enum": ["SUCCESS", "NOT_FOUND", "TRANSIENT_ERROR", "PERMANENT_ERROR"]},
+    "http_status": {"type": ["integer", "null"]},
+    "error": {"type": ["string", "null"]},
+    "payload": {"type": ["object", "null"]}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GEO Candidate Gate row v1",
+  "type": "object",
+  "required": ["geo_gate_decision_id","company_candidate_id","semantic_role","phase08_resolution_status","gate_status","candidate_snapshot_included","adjudication_required","policy_id"],
+  "properties": {
+    "geo_gate_decision_id": {"type":"string","pattern":"^GGATE_"},
+    "company_candidate_id": {"type":"string","minLength":1},
+    "semantic_role": {"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "phase08_resolution_status": {"enum":["RESOLVED","UNKNOWN","REVIEW","CONFLICT"]},
+    "gate_status": {"enum":["AUTO_ELIGIBLE_CANDIDATE","PRESERVE_UNKNOWN","MANUAL_REVIEW_REQUIRED","MANUAL_ADJUDICATION_REQUIRED","BLOCKED_INVALID"]},
+    "candidate_snapshot_included": {"enum":["0","1"]},
+    "adjudication_required": {"enum":["0","1"]},
+    "phase08_fact_candidate_ids_json": {"type":"string"},
+    "phase08_location_candidate_ids_json": {"type":"string"},
+    "policy_id": {"const":"GEO_CANDIDATE_GATE_ADJUDICATION_V1"}
+  },
+  "additionalProperties": true
+}

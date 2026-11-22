@@ -1,0 +1,33 @@
+{
+  "source_checkpoint_sha256": "983d903a209995689d11ad31e80a0ea1a71d6676fbe0e793f4d7954a945f6383",
+  "files": {
+    "v6/src/esg_pipeline/contracts.py": {
+      "before_sha256": "b9440419bc1b01f85fc23ddb0b7031719fdf0ee15db5e842ff7cb7d92eaaf53b",
+      "after_sha256": "ffacf52aa29c0cee9583375157f99d3ff025d68c719557db772fa0b4aca05edf"
+    },
+    "v6/src/esg_pipeline/evidence_policy.py": {
+      "before_sha256": "75fb49e598fec31e4d071cf087be1541393910d24180ba7d4fd7c06c4f8abd25",
+      "after_sha256": "22984e8fcf7b39d3c1a6e8d6c0a8d3c3794dc695635e751a6b07e755e3067ef0"
+    },
+    "v6/src/esg_pipeline/evidence_policy_stage.py": {
+      "before_sha256": "50b6457d8bce55c254e26b1b37ee8c6e303edb431760b635ffff34b0bb04230f",
+      "after_sha256": "b4c12fa26ebdb9dfd41d2421a243c2f42e0dbd76c13c066a7f4050b4e16b32fc"
+    },
+    "v6/src/esg_pipeline/rfsd_collect.py": {
+      "before_sha256": "e7a6757c355fe894551458c47bf0a6705ebf0172328a93bdab4703368d3e4a3a",
+      "after_sha256": "9b5b589280f77051b77cc44ca8fea817ba378b636fe0697bc8e1bbf897c3a026"
+    },
+    "v6/src/esg_pipeline/rfsd_collect_stage.py": {
+      "before_sha256": "93b4d06f9ffe296efd161ce1e357df5d80e9cded7793f53852b2a197597fa992",
+      "after_sha256": "593b2ae765155005051d96cb6f147d178d892c02e5d2eff4616b101ad08e5123"
+    },
+    "v6/src/esg_pipeline/rfsd_discover.py": {
+      "before_sha256": "806d69f7f1c6594bf523dfa5981e03ae13aecbd02d32b5b63a68470432117ca6",
+      "after_sha256": "8b04fe51be90634c349f7bc00a6c8fb1315b1f2dd9616f3b3b3fe2e5e46567ee"
+    },
+    "v6/src/esg_pipeline/snapshot_stage.py": {
+      "before_sha256": "c0ed06d5c977b49959214a16e487e9cee1937b0c234776030a6206273dee204e",
+      "after_sha256": "29439db82e7de1c28c2366d477e335e489dbeff43887315ce8ca6a29ec50c7fd"
+    }
+  }
+}

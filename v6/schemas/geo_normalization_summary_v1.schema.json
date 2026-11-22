@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hse_esg.geo_normalization_summary.v1",
+  "type":"object",
+  "required":["policy_id","mode","gating","network_calls","routing_changes","location_candidates","evidence_links","forbidden_inference_counts"],
+  "properties": {
+    "policy_id":{"type":"string"},"mode":{"type":"string"},"gating":{"type":"boolean"},
+    "network_calls":{"type":"integer"},"routing_changes":{"type":"integer"},
+    "location_candidates":{"type":"integer"},"region_candidates":{"type":"integer"},"legal_address_candidates":{"type":"integer"},
+    "evidence_links":{"type":"integer"},"normalized_region_candidates":{"type":"integer"},"unresolved_region_candidates":{"type":"integer"},
+    "valid_coordinate_candidates":{"type":"integer"},"normalization_status_counts":{"type":"object"},"coordinate_status_counts":{"type":"object"},
+    "finding_severity_counts":{"type":"object"},"finding_rule_counts":{"type":"object"},"forbidden_inference_counts":{"type":"object"},
+    "run_id":{"type":"string"},"stage_name":{"type":"string"},"shadow_only":{"type":"boolean"},"input_geo_evidence_rows":{"type":"integer"},
+    "region_reference_rows":{"type":"integer"},"region_reference_sha256":{"type":"string"}
+  },
+  "additionalProperties": true
+}

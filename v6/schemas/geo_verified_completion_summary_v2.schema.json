@@ -1,0 +1,17 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Verified Completion Summary v2","type":"object",
+  "required":["policy_id","mode","phase10_contract_version","completion_gate_rows","verified_candidate_snapshot_rows","structural_observation_rows","accepted_structural_operation_evidence_rows","spark_structure_content_manifest_sha256","approved_geo_outputs","network_calls","budibase_writes","routing_changes","final_geo_writes"],
+  "properties":{
+    "policy_id":{"const":"SPARK_GEO_EVIDENCE_COMPLETION_V2"},
+    "mode":{"const":"shadow"},
+    "phase10_contract_version":{"const":"SPARK_GEO_EVIDENCE_COMPLETION_V2"},
+    "approved_geo_outputs":{"const":0},
+    "network_calls":{"const":0},
+    "budibase_writes":{"const":0},
+    "routing_changes":{"const":0},
+    "final_geo_writes":{"const":0},
+    "legal_address_projection_from_structure_input":{"const":0},
+    "spark_structure_content_manifest_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"}
+  },"additionalProperties":true
+}

@@ -1,0 +1,33 @@
+{
+  "policy_id": "GEO_LOCATION_NORMALIZATION_SHADOW_V1",
+  "mode": "shadow",
+  "gating": false,
+  "network_enabled": false,
+  "fuzzy_matching": false,
+  "infer_region_from_inn": false,
+  "infer_headquarters_from_registration": false,
+  "infer_operation_from_registration": false,
+  "promote_legal_address_to_headquarters": false,
+  "promote_legal_address_to_operation": false,
+  "assign_final_roles": false,
+  "merge_region_and_address_candidates": false,
+  "operation_split": {
+    "always_delimiters": [";", "|", "\\n"],
+    "comma_split_only_when_all_tokens_are_exact_region_aliases": true,
+    "preserve_unrecognized_segment": true
+  },
+  "coordinates": {
+    "require_complete_pair": true,
+    "latitude_min": -90.0,
+    "latitude_max": 90.0,
+    "longitude_min": -180.0,
+    "longitude_max": 180.0,
+    "conflict_action": "REVIEW_AND_CLEAR_SELECTED_COORDINATES"
+  },
+  "unknown_semantics": {
+    "unrecognized_region": "REVIEW",
+    "missing_region_evidence": "UNKNOWN",
+    "partial_coordinates": "REVIEW",
+    "coordinates_without_address": "REVIEW"
+  }
+}

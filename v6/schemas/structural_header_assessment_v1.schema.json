@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hse_esg.structural_header_assessment.v1",
+  "type": "object",
+  "required": ["status", "shadow_severity", "encoding", "delimiter", "observed", "expected"],
+  "properties": {
+    "status": {"enum": ["EXACT", "HEADER_LIKE_NON_EXACT", "MISSING_OR_UNRECOGNIZED", "EMPTY_FILE"]},
+    "shadow_severity": {"enum": ["INFO", "REVIEW"]},
+    "encoding": {"type": "string"},
+    "delimiter": {"type": "string"},
+    "observed": {"type": "array", "items": {"type": "string"}},
+    "expected": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

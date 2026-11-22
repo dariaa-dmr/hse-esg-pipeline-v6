@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CompanyCandidateV1",
+  "type": "object",
+  "required": ["company_candidate_id", "identifier_type", "identifier_value", "verification_status", "resolution_outcome_shadow"],
+  "properties": {
+    "company_candidate_id": {"type": "string", "pattern": "^CMP_[0-9a-f]{24}$"},
+    "identifier_type": {"const": "INN"},
+    "identifier_value": {"type": "string", "pattern": "^(?:[0-9]{10}|[0-9]{12})$"},
+    "verification_status": {"enum": ["VERIFIED_DADATA_INN", "UNVERIFIED_NOT_CHECKED", "UNVERIFIED_NOT_FOUND", "UNVERIFIED_PROVIDER_ERROR", "CONFLICT_DADATA_INN", "EVIDENCE_INCONSISTENT"]},
+    "resolution_outcome_shadow": {"enum": ["PASS", "REVIEW", "FAIL"]},
+    "provider_status": {"enum": ["SUCCESS", "NOT_FOUND", "NOT_CHECKED", "TRANSIENT_ERROR", "PERMANENT_ERROR"]},
+    "preferred_name_candidate": {"type": "string"},
+    "preferred_name_source": {"enum": ["DADATA", "SOURCE_OFFICIAL", "SOURCE_DISPLAY", ""]},
+    "preferred_name_verified": {"enum": ["0", "1"]},
+    "name_relation_to_dadata": {"enum": ["EXACT_CORE_ORDER", "SAME_CORE_TOKENS_DIFFERENT_ORDER", "DIFFERENT_CORE_NAME", "SOURCE_NAME_UNAVAILABLE", "DADATA_NAME_UNAVAILABLE"]},
+    "multi_label": {"enum": ["0", "1"]}
+  },
+  "additionalProperties": true
+}

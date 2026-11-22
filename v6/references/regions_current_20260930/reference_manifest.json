@@ -1,0 +1,21 @@
+{
+  "schema": "hse_esg.region_reference_manifest.v1",
+  "reference_id": "REGIONS_CURRENT_COMPAT_20260930_V1",
+  "generated_from": [
+    {
+      "source": "legacy_v5.5 regions_reference.py",
+      "sha256": "2f07e7f8f49835efab7f0d9d65fd0645215154330f376e5aea5cb5a6c96fccf6",
+      "role": "complete code/name/federal-district fallback vocabulary"
+    },
+    {
+      "source": "GEO_AUDIT_HANDOFF_20260930(2).zip/04_PROD_COMPANY_REGIONS.csv",
+      "archive_sha256": "317b89b7c74c6503a30fb5ccc802ccbcf55cfc8d458d13a6334bc5504817d431",
+      "inner_sha256": "3691044e6cfab658e25ffa65bb25c4e426ec56475bc325dd397c635ea191b38a",
+      "role": "current PROD observed canonical region names by code"
+    }
+  ],
+  "rows": 86,
+  "current_prod_name_overrides": 28,
+  "reference_sha256": "4aed17647a20631f48f0edefc711e982a22ef8ac1739cdf9b86fb1cedaaf47db",
+  "notes": "No external lookup. Current PROD observed names override legacy display names; legacy map supplies remaining code vocabulary and aliases. Safe autonomous-district abbreviation aliases (e.g. Ненецкий АО) are included for deterministic address matching."
+}

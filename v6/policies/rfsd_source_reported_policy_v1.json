@@ -1,0 +1,14 @@
+{
+  "policy_id": "RFSD_REVENUE_OBSERVATION_V1",
+  "mode": "shadow",
+  "source": "RFSD",
+  "epistemic_status": "SOURCE_REPORTED",
+  "metric": "revenue",
+  "source_field": "line_2110",
+  "default_target_year": 2025,
+  "direct_fns_egrul": "DEFERRED",
+  "verified_fact_writes": false,
+  "size_routing": false,
+  "geo_approval": false,
+  "notes": "Policy is a pinned implementation description, not a user-editable decision engine. Ready requires filed=1 imputed=0 outlier=0 totals_adjustment=0 articulated=1; missing/unknown flags remain REVIEW. Ready never means VERIFIED."
+}

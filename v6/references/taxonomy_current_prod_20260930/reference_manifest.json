@@ -1,0 +1,28 @@
+{
+  "reference_id": "TAXONOMY_CURRENT_PROD_20260930_V1",
+  "source": "read-only taxonomy audit package derived from current PROD snapshot",
+  "source_snapshot_date": "2026-09-30",
+  "hierarchy": "Sector -> Industry -> Subindustry",
+  "counts": {
+    "sectors": 5,
+    "industries": 23,
+    "subindustries": 105
+  },
+  "relationship_status_counts": {
+    "PASS_ONE": 105
+  },
+  "canonical_reference_file": "taxonomy_reference_v1.csv",
+  "canonical_reference_sha256": "cd2689c81a0ae77a681d038e947825c1e717f26e31589d1965da22c1c2c87383",
+  "source_file_hashes": {
+    "02_SUBINDUSTRIES.csv": "080cea341cc92b98d0e92cc27530b24c63026cf5cc3dddac3ffba504a8afa8ce",
+    "03_INDUSTRIES.csv": "b884e4175a8fa32eebf89069e995fe237906decd51d86bb80f9a975f4a0fe4ce",
+    "04_SECTORS.csv": "3605a584e31c317816bbf952feace5544e999ca23d8e148679324d0afdc48f84",
+    "05_TAXONOMY_SUMMARY.json": "de982e82e4c96c7c63f257b26366de0973dad02fb2e60951df047b744c31168e",
+    "06_RELATIONSHIP_ISSUES.csv": "06de6e0de71cc7cb6c15b1902919e2464854584c90fa9a7d071da09025457072"
+  },
+  "notes": [
+    "Reference names are preserved exactly as audited; no silent spelling correction is applied.",
+    "Unused reference subindustries remain valid taxonomy vocabulary.",
+    "This reference validates taxonomy semantics only; it does not infer geography or company behavior."
+  ]
+}

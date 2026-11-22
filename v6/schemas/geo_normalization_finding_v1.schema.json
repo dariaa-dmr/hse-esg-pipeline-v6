@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hse_esg.geo_normalization_finding.v1",
+  "type": "object",
+  "required": ["finding_id","severity","rule_id","message","details_json"],
+  "properties": {
+    "finding_id":{"type":"string","pattern":"^GEONF_"},
+    "company_candidate_id":{"type":"string"},
+    "geo_evidence_id":{"type":"string"},
+    "source_record_id":{"type":"string"},
+    "severity":{"enum":["INFO","REVIEW","FAIL"]},
+    "rule_id":{"type":"string"},
+    "message":{"type":"string"},
+    "details_json":{"type":"string"}
+  },
+  "additionalProperties": false
+}

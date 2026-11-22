@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SPARK structural observation v1",
+  "type": "object",
+  "required": [
+    "structure_observation_id", "contract_version", "parent_inn", "source_method", "source_dataset",
+    "raw_artifact_ref", "raw_artifact_sha256", "raw_relation_group",
+    "raw_relation_tag", "same_legal_entity", "normalized_relation_class",
+    "projection_eligibility"
+  ],
+  "properties": {
+    "structure_observation_id": {"type": "string", "pattern": "^SSO_"},
+    "contract_version": {"const": "SPARK_STRUCTURE_OBSERVATION_V1"},
+    "source_method": {"const": "CompanyStructure"},
+    "projection_eligibility": {
+      "enum": ["AUTO_ELIGIBLE_CANDIDATE", "NOT_TARGET_COMPANY_LOCATION", "MANUAL_REVIEW_REQUIRED"]
+    },
+    "normalized_relation_class": {
+      "enum": ["REPRESENTATIVE_OFFICE", "BRANCH", "SEPARATE_SUBDIVISION", "SUBDIVISION_OF_SUBDIVISION", "SUBSIDIARY", "COOWNER", "UNKNOWN"]
+    }
+  },
+  "additionalProperties": true
+}

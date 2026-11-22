@@ -1,0 +1,9 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Verified Completion Finding row v1","type":"object",
+  "required":["finding_id","severity","rule_id","message"],
+  "properties":{
+    "finding_id":{"type":"string","pattern":"^SGCF_"},
+    "severity":{"enum":["INFO","REVIEW","FAIL"]}
+  },"additionalProperties":true
+}

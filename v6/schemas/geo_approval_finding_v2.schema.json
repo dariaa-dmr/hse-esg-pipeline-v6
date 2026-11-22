@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Approval Finding v2",
+  "type":"object",
+  "required":["finding_id","company_candidate_id","semantic_role","severity","rule_id","message"],
+  "properties":{
+    "finding_id":{"type":"string","pattern":"^GAF_"},
+    "semantic_role":{"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "severity":{"enum":["INFO","REVIEW","FAIL"]}
+  },
+  "additionalProperties":true
+}

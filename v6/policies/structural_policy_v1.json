@@ -1,0 +1,56 @@
+{
+  "policy_id": "STRUCTURAL_SHADOW_V1",
+  "mode": "shadow",
+  "gating": false,
+  "description": "Structural validation policy for Phase 02. Findings are reported but do not change parser partitions or run membership.",
+  "outcome_precedence": ["FAIL", "REVIEW", "PASS"],
+  "rules": {
+    "inn": {
+      "required": true,
+      "accepted_lengths": [10, 12],
+      "digits_only": true,
+      "invalid_severity": "FAIL"
+    },
+    "names": {
+      "at_least_one_of": ["CompanyName", "CompanyNameOfficial"],
+      "missing_both_severity": "FAIL",
+      "missing_one_severity": "WARNING"
+    },
+    "taxonomy": {
+      "required_fields": ["Sector", "Industry", "Subindustry"],
+      "missing_severity": "REVIEW"
+    },
+    "region_registration": {
+      "required_for_collection_contract": true,
+      "missing_severity": "REVIEW"
+    },
+    "region_head_office": {
+      "required": false,
+      "empty_means": "UNKNOWN"
+    },
+    "region_operation": {
+      "required": false,
+      "empty_means": "UNKNOWN"
+    },
+    "source": {
+      "required": true,
+      "missing_severity": "REVIEW"
+    },
+    "description": {
+      "required_for_identity": false,
+      "missing_severity": "WARNING"
+    },
+    "url": {
+      "required": false,
+      "allowed_schemes": ["http", "https"],
+      "malformed_severity": "REVIEW"
+    },
+    "lineage": {
+      "source_record_id_required": true,
+      "source_artifact_sha256_required": true,
+      "source_row_no_required": true,
+      "physical_line_required": true,
+      "raw_line_required": true
+    }
+  }
+}

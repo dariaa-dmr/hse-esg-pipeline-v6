@@ -1,0 +1,276 @@
+{
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "FINANCIAL_PROJECTION_V1"
+    },
+    "policy_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "inn": {
+      "type": "string"
+    },
+    "company_candidate_id": {
+      "type": "string"
+    },
+    "metric": {
+      "const": "revenue"
+    },
+    "target_year": {
+      "type": "integer"
+    },
+    "latest_available": {
+      "type": "object",
+      "properties": {
+        "inn": {
+          "type": "string"
+        },
+        "company_candidate_id": {
+          "type": "string"
+        },
+        "metric": {
+          "const": "revenue"
+        },
+        "target_year": {
+          "type": "integer"
+        },
+        "selected_year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "SOURCE_REPORTED",
+            "SOURCE_REPORTED_REVIEW",
+            "NOT_FOUND",
+            "SEARCH_INCOMPLETE",
+            "CONFLICT"
+          ]
+        },
+        "value_rub": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "const": "RUB"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "search_complete": {
+          "type": "boolean"
+        },
+        "verified_facts_modified": {
+          "const": false
+        }
+      },
+      "required": [
+        "inn",
+        "company_candidate_id",
+        "metric",
+        "target_year",
+        "selected_year",
+        "status",
+        "value_rub",
+        "unit",
+        "evidence_ids",
+        "search_complete",
+        "verified_facts_modified"
+      ],
+      "additionalProperties": true
+    },
+    "latest_verified": {
+      "type": "object",
+      "properties": {
+        "inn": {
+          "type": "string"
+        },
+        "company_candidate_id": {
+          "type": "string"
+        },
+        "metric": {
+          "const": "revenue"
+        },
+        "target_year": {
+          "type": "integer"
+        },
+        "selected_year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "SOURCE_REPORTED",
+            "SOURCE_REPORTED_REVIEW",
+            "NOT_FOUND",
+            "SEARCH_INCOMPLETE",
+            "CONFLICT"
+          ]
+        },
+        "value_rub": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "const": "RUB"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "search_complete": {
+          "type": "boolean"
+        },
+        "verified_facts_modified": {
+          "const": false
+        }
+      },
+      "required": [
+        "inn",
+        "company_candidate_id",
+        "metric",
+        "target_year",
+        "selected_year",
+        "status",
+        "value_rub",
+        "unit",
+        "evidence_ids",
+        "search_complete",
+        "verified_facts_modified"
+      ],
+      "additionalProperties": true
+    },
+    "latest_source_reported": {
+      "type": "object",
+      "properties": {
+        "inn": {
+          "type": "string"
+        },
+        "company_candidate_id": {
+          "type": "string"
+        },
+        "metric": {
+          "const": "revenue"
+        },
+        "target_year": {
+          "type": "integer"
+        },
+        "selected_year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "VERIFIED",
+            "SOURCE_REPORTED",
+            "SOURCE_REPORTED_REVIEW",
+            "NOT_FOUND",
+            "SEARCH_INCOMPLETE",
+            "CONFLICT"
+          ]
+        },
+        "value_rub": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "const": "RUB"
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "search_complete": {
+          "type": "boolean"
+        },
+        "verified_facts_modified": {
+          "const": false
+        }
+      },
+      "required": [
+        "inn",
+        "company_candidate_id",
+        "metric",
+        "target_year",
+        "selected_year",
+        "status",
+        "value_rub",
+        "unit",
+        "evidence_ids",
+        "search_complete",
+        "verified_facts_modified"
+      ],
+      "additionalProperties": true
+    },
+    "outcome": {
+      "enum": [
+        "SEARCH_INCOMPLETE",
+        "CONFLICT",
+        "NOT_FOUND",
+        "FOUND_REVIEW",
+        "FOUND_HISTORICAL",
+        "FOUND_CURRENT"
+      ]
+    },
+    "comparison_statuses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "description_use": {
+      "const": "NOT_AUTHORIZED"
+    },
+    "release_use": {
+      "const": "NOT_AUTHORIZED"
+    },
+    "canonical_fact_writes": {
+      "const": 0
+    },
+    "projection_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "contract_version",
+    "policy_sha256",
+    "inn",
+    "company_candidate_id",
+    "metric",
+    "target_year",
+    "latest_available",
+    "latest_verified",
+    "latest_source_reported",
+    "outcome",
+    "comparison_statuses",
+    "description_use",
+    "release_use",
+    "canonical_fact_writes",
+    "projection_id"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

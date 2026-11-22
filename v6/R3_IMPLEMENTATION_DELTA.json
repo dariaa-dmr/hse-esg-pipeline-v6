@@ -1,0 +1,15 @@
+{
+  "baseline_sha256": "412a9aed62a80e3bd30007602d87b68f4289a6d1bf209b7903d045120c075ee2",
+  "files": {
+    "v6/src/esg_pipeline/snapshot_stage.py": {
+      "before_sha256": "6eff02aa2dc751478685ff1ea5014bcd45c74a95ee2d2bf821299fb425ebbf1e",
+      "after_sha256": "c0ed06d5c977b49959214a16e487e9cee1937b0c234776030a6206273dee204e",
+      "reason": "R3 tested native contract integration; authorization policy unchanged"
+    },
+    "v6/src/esg_pipeline/evidence_policy_stage.py": {
+      "before_sha256": "e354c07377379b88af0142beecc1b457f8ff04db2f20aa265c4fbbb7be98feed",
+      "after_sha256": "50b6457d8bce55c254e26b1b37ee8c6e303edb431760b635ffff34b0bb04230f",
+      "reason": "R3 tested native contract integration; authorization policy unchanged"
+    }
+  }
+}

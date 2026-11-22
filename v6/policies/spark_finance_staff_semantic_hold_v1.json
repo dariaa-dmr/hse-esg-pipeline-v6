@@ -1,0 +1,47 @@
+{
+  "contract": "SPARK_FINANCE_STAFF_SEMANTIC_HOLD_V1",
+  "status": "SAFE_RAW_INTAKE_ONLY_NOT_ATTESTED",
+  "source_route": "SPARK GetCompanyExtendedReport XML",
+  "effective_scope": "opt-in SPARK_RAW_*_UNVALIDATED observations",
+  "finance_2110": {
+    "metric": "revenue",
+    "definition_from_xml": "Выручка, код 2110, Отчет о финансовых результатах",
+    "value_handling": "EXACT_RAW_NO_MULTIPLIER",
+    "monetary_unit": "UNCONFIRMED",
+    "scale_to_rub": null,
+    "period": "USE_EXPLICIT_FINPERIOD_DATES",
+    "admission": "HOLD"
+  },
+  "fts_income": {
+    "metric": "fts_income",
+    "definition": "ФНС сведения о доходах по бухгалтерской (финансовой) отчетности; exact XML contract unconfirmed",
+    "not_equivalent_to": "revenue",
+    "value_handling": "EXACT_RAW_NO_MULTIPLIER_NO_DERIVATION",
+    "monetary_unit": "UNCONFIRMED",
+    "scale_to_rub": null,
+    "missing_year": "NO_BACKFILL_OR_COMPUTED_SUBSTITUTE",
+    "admission": "HOLD"
+  },
+  "fts_staff": {
+    "metric": "employees",
+    "staff_definition": "UNATTESTED_XML_FIELD; average headcount plausible but not certified",
+    "date": "PRESERVE_ACTUALDATE_NO_POINT_IN_TIME_INFERENCE",
+    "unit": "PERSONS_INFERRED_NOT_ATTESTED",
+    "explicit_zero": "PRESERVE_AS_ZERO_REVIEW_NOT_NULL_NOT_ONE",
+    "missing_field": "NO_OBSERVATION_NOT_ZERO",
+    "admission": "HOLD"
+  },
+  "unconditional_guards": {
+    "identity_period_provenance": "REQUIRED",
+    "rfsd_comparison": "DOES_NOT_ATTEST_SPARK_UNIT",
+    "spark_raw_capability_registration": "PROHIBITED",
+    "canonical_or_source_view_promotion": "PROHIBITED",
+    "dev_prod_writes": false
+  },
+  "provider_confirmation_required": [
+    "Finance/2110 and FinanceAndTaxesFTS/Income numeric units in XML",
+    "Income field definition and source derivation",
+    "StaffNumberFTS/Number reporting period, ActualDate and zero semantics"
+  ],
+  "approved_for_promotion": false
+}

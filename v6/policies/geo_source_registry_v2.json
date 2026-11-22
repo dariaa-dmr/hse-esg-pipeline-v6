@@ -1,0 +1,58 @@
+{
+  "registry_version": "GEO_SOURCE_REGISTRY_V2",
+  "purpose": "Trust registry with evidence-type-level role capability for GEO approval.",
+  "sources": [
+    {
+      "source_id": "DADATA",
+      "display_name": "Dadata",
+      "trust_tier": "VERIFIED",
+      "active": true,
+      "evidence_capabilities": [
+        {"evidence_type": "DADATA_LEGAL_ADDRESS", "allowed_roles": ["REGISTRATION"]}
+      ],
+      "temporal_fields_supported": ["effective_date", "source_update_date", "retrieved_at"]
+    },
+    {
+      "source_id": "SPARK",
+      "display_name": "SPARK",
+      "trust_tier": "VERIFIED",
+      "active": true,
+      "evidence_capabilities": [
+        {"evidence_type": "SPARK_LEGAL_ADDRESS", "allowed_roles": ["REGISTRATION"]},
+        {"evidence_type": "SPARK_STRUCTURAL_OPERATION_LOCATION", "allowed_roles": ["OPERATION"]}
+      ],
+      "temporal_fields_supported": ["effective_date", "source_update_date", "retrieved_at"]
+    },
+    {
+      "source_id": "SOURCE_RECORD",
+      "display_name": "Legacy/source record claim",
+      "trust_tier": "UNVERIFIED",
+      "active": true,
+      "evidence_capabilities": [
+        {"evidence_type": "SOURCE_CLAIM", "allowed_roles": []}
+      ],
+      "temporal_fields_supported": []
+    },
+    {
+      "source_id": "OFFICIAL_WEBSITE",
+      "display_name": "Official company website",
+      "trust_tier": "VERIFIED",
+      "active": false,
+      "evidence_capabilities": [
+        {"evidence_type": "OFFICIAL_WEBSITE_EXPLICIT_ROLE_ADDRESS", "allowed_roles": ["REGISTRATION", "HEADQUARTERS", "OPERATION"]}
+      ],
+      "temporal_fields_supported": ["effective_date", "source_publication_date", "source_update_date", "retrieved_at"]
+    },
+    {
+      "source_id": "EGRUL_FNS",
+      "display_name": "EGRUL / FNS",
+      "trust_tier": "VERIFIED",
+      "active": false,
+      "evidence_capabilities": [
+        {"evidence_type": "EGRUL_LEGAL_REGISTRATION", "allowed_roles": ["REGISTRATION"]},
+        {"evidence_type": "EGRUL_EXPLICIT_HQ", "allowed_roles": ["HEADQUARTERS"]}
+      ],
+      "temporal_fields_supported": ["effective_date", "valid_from", "valid_to", "source_publication_date", "retrieved_at"]
+    }
+  ]
+}

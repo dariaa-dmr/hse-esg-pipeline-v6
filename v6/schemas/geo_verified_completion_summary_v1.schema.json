@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Verified Completion Summary v1","type":"object",
+  "required":["policy_id","mode","completion_gate_rows","verified_candidate_snapshot_rows","manual_queue_rows","approved_geo_outputs","description_inputs_emitted","network_calls","budibase_writes","routing_changes","final_geo_writes"],
+  "properties":{
+    "policy_id":{"const":"SPARK_GEO_EVIDENCE_COMPLETION_V1"},
+    "mode":{"const":"shadow"},
+    "approved_geo_outputs":{"const":0},
+    "description_inputs_emitted":{"const":0},
+    "network_calls":{"const":0},
+    "budibase_writes":{"const":0},
+    "routing_changes":{"const":0},
+    "final_geo_writes":{"const":0}
+  },"additionalProperties":true
+}

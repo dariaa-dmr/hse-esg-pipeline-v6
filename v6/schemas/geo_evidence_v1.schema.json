@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoEvidenceV1",
+  "type": "object",
+  "required": [
+    "geo_evidence_id",
+    "provider",
+    "evidence_type",
+    "semantic_role_claim",
+    "source_field"
+  ],
+  "properties": {
+    "geo_evidence_id": {
+      "type": "string",
+      "pattern": "^GEOE_"
+    },
+    "provider": {
+      "enum": [
+        "SOURCE_RECORD",
+        "DADATA"
+      ]
+    },
+    "evidence_type": {
+      "enum": [
+        "SOURCE_REGION_CLAIM",
+        "DADATA_LEGAL_ADDRESS",
+        "DADATA_LEGAL_ADDRESS_COORDINATES"
+      ]
+    },
+    "semantic_role_claim": {
+      "enum": [
+        "",
+        "REGISTRATION",
+        "HEADQUARTERS",
+        "OPERATION"
+      ]
+    },
+    "source_field": {
+      "type": "string"
+    },
+    "raw_region_text": {
+      "type": "string"
+    },
+    "address_text": {
+      "type": "string"
+    },
+    "latitude": {
+      "type": "string"
+    },
+    "longitude": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

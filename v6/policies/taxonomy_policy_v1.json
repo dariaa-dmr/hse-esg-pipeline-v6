@@ -1,0 +1,15 @@
+{
+  "policy_id": "TAXONOMY_SHADOW_V1",
+  "mode": "shadow",
+  "gating": false,
+  "reference_id": "TAXONOMY_CURRENT_PROD_20260930_V1",
+  "rules": {
+    "unknown_label_severity": "FAIL",
+    "hierarchy_mismatch_severity": "FAIL",
+    "normalized_equivalent_severity": "REVIEW",
+    "missing_taxonomy_severity": "FAIL",
+    "multi_label_company_allowed": true,
+    "duplicate_inn_is_not_taxonomy_error": true,
+    "fuzzy_autocorrect": false
+  }
+}

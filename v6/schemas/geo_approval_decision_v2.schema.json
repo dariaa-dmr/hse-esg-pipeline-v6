@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Approval Decision v2",
+  "type":"object",
+  "required":["geo_approval_decision_id","company_candidate_id","semantic_role","approval_status","policy_id","source_registry_version"],
+  "properties":{
+    "geo_approval_decision_id":{"type":"string","pattern":"^GAPP_"},
+    "semantic_role":{"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "approval_status":{"enum":["APPROVED","PRESERVE_UNKNOWN","MANUAL_VERIFICATION_REQUIRED","MANUAL_REVIEW_REQUIRED","MANUAL_ADJUDICATION_REQUIRED"]},
+    "review_required":{"enum":["0","1"]},
+    "policy_id":{"const":"GEO_APPROVAL_POLICY_V2"},
+    "source_registry_version":{"const":"GEO_SOURCE_REGISTRY_V2"}
+  },
+  "additionalProperties":true
+}

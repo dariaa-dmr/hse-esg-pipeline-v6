@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hse_esg.geo_location_evidence_link.v1",
+  "type": "object",
+  "required": ["location_candidate_id","geo_evidence_id","company_candidate_id","relationship_type","evidence_raw_value","segment_raw_value","normalized_value"],
+  "properties": {
+    "location_candidate_id":{"type":"string","pattern":"^LOCC_"},
+    "geo_evidence_id":{"type":"string","pattern":"^GEOE_"},
+    "company_candidate_id":{"type":"string"},
+    "source_record_id":{"type":"string"},
+    "provider":{"type":"string"},
+    "evidence_type":{"type":"string"},
+    "evidence_role_claim":{"type":"string"},
+    "relationship_type":{"type":"string"},
+    "evidence_raw_value":{"type":"string"},
+    "segment_raw_value":{"type":"string"},
+    "normalized_value":{"type":"string"},
+    "segment_index":{"type":"string"}
+  },
+  "additionalProperties": false
+}

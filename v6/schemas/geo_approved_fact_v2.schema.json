@@ -1,0 +1,17 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Approved Fact Shadow v2",
+  "type":"object",
+  "required":["geo_approved_fact_id","company_candidate_id","semantic_role","approval_status","approval_scope","policy_id","source_registry_version","release_scope"],
+  "properties":{
+    "geo_approved_fact_id":{"type":"string","pattern":"^GAFCT_"},
+    "semantic_role":{"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "approval_status":{"const":"APPROVED_SHADOW"},
+    "approval_scope":{"enum":["REGION","LEGAL_ADDRESS","MULTIPLE_LOCATIONS"]},
+    "policy_id":{"const":"GEO_APPROVAL_POLICY_V2"},
+    "source_registry_version":{"const":"GEO_SOURCE_REGISTRY_V2"},
+    "release_scope":{"const":"SHADOW_APPROVED_CURRENT_RELEASE"},
+    "temporal_status":{"enum":["DATE_NOT_AVAILABLE","LATEST_VERIFIED_DATE_AVAILABLE","NO_CANDIDATE","DATE_TIE_REQUIRES_REVIEW"]}
+  },
+  "additionalProperties":true
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoEvidenceFindingV1",
+  "type": "object",
+  "required": [
+    "finding_id",
+    "severity",
+    "rule_id",
+    "message"
+  ],
+  "properties": {
+    "finding_id": {
+      "type": "string",
+      "pattern": "^GEOF_"
+    },
+    "severity": {
+      "enum": [
+        "INFO",
+        "REVIEW",
+        "FAIL"
+      ]
+    },
+    "rule_id": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

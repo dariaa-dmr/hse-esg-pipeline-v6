@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GEO Candidate Snapshot row v1",
+  "type": "object",
+  "required": ["geo_snapshot_candidate_id","geo_gate_decision_id","snapshot_status","geo_fact_candidate_id","company_candidate_id","semantic_role","location_candidate_id","phase09_policy_id"],
+  "properties": {
+    "geo_snapshot_candidate_id": {"type":"string","pattern":"^GSNAP_"},
+    "geo_gate_decision_id": {"type":"string","pattern":"^GGATE_"},
+    "snapshot_status": {"const":"ELIGIBLE_SHADOW_CANDIDATE"},
+    "geo_fact_candidate_id": {"type":"string","pattern":"^GFACT_"},
+    "company_candidate_id": {"type":"string","minLength":1},
+    "semantic_role": {"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "location_candidate_id": {"type":"string","minLength":1},
+    "phase09_policy_id": {"const":"GEO_CANDIDATE_GATE_ADJUDICATION_V1"}
+  },
+  "additionalProperties": true
+}

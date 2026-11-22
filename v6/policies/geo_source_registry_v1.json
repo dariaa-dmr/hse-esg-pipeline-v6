@@ -1,0 +1,56 @@
+{
+  "registry_version": "GEO_SOURCE_REGISTRY_V1",
+  "purpose": "Extensible trust and role-capability registry for GEO evidence providers.",
+  "sources": [
+    {
+      "source_id": "DADATA",
+      "display_name": "Dadata",
+      "trust_tier": "VERIFIED",
+      "active": true,
+      "role_capabilities": ["REGISTRATION"],
+      "evidence_types": ["LEGAL_ADDRESS"],
+      "temporal_fields_supported": ["effective_date", "source_update_date", "retrieved_at"],
+      "notes": "Verified provider. Legal address supports REGISTRATION only; it does not imply HQ or OPERATION."
+    },
+    {
+      "source_id": "SPARK",
+      "display_name": "SPARK",
+      "trust_tier": "VERIFIED",
+      "active": true,
+      "role_capabilities": ["REGISTRATION"],
+      "evidence_types": ["LEGAL_ADDRESS"],
+      "temporal_fields_supported": ["effective_date", "source_update_date", "retrieved_at"],
+      "notes": "Verified provider. LegalAddresses/Address supports REGISTRATION only; it does not imply HQ or OPERATION."
+    },
+    {
+      "source_id": "SOURCE_RECORD",
+      "display_name": "Legacy/source record claim",
+      "trust_tier": "UNVERIFIED",
+      "active": true,
+      "role_capabilities": [],
+      "evidence_types": ["SOURCE_CLAIM"],
+      "temporal_fields_supported": [],
+      "notes": "Retained for provenance and audit. Never sufficient for automatic approval."
+    },
+    {
+      "source_id": "OFFICIAL_WEBSITE",
+      "display_name": "Official company website",
+      "trust_tier": "VERIFIED",
+      "active": false,
+      "role_capabilities": ["HEADQUARTERS", "OPERATION", "REGISTRATION"],
+      "evidence_types": ["EXPLICIT_ROLE_ADDRESS"],
+      "temporal_fields_supported": ["effective_date", "source_publication_date", "source_update_date", "retrieved_at"],
+      "notes": "Registry-ready future source. Activation requires a dedicated evidence acquisition contract and role-specific extraction."
+    },
+    {
+      "source_id": "EGRUL_FNS",
+      "display_name": "EGRUL / FNS",
+      "trust_tier": "VERIFIED",
+      "active": false,
+      "role_capabilities": ["REGISTRATION", "HEADQUARTERS"],
+      "evidence_types": ["LEGAL_REGISTRATION", "EXPLICIT_HQ"],
+      "temporal_fields_supported": ["effective_date", "valid_from", "valid_to", "source_publication_date", "retrieved_at"],
+      "notes": "Registry-ready future source. Activation requires explicit field/evidence mapping and temporal contract."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "dataset_version": "TEST_FIXTURE",
+  "dataset_revision": "synthetic-v1",
+  "source_url": "https://example.org/rfsd-fixture",
+  "retrieved_at": "2026-10-08T12:00:00Z",
+  "input_unit": "THOUSAND_RUB",
+  "unit_evidence": "Synthetic fixture explicit unit; not production financial data",
+  "partition_year": 2025
+}

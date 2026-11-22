@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dadata evidence link v1",
+  "type": "object",
+  "required": ["source_record_id", "inn_query", "provider_status", "dadata_outcome_shadow"],
+  "properties": {
+    "source_record_id": {"type": "string"},
+    "inn_query": {"type": "string"},
+    "dadata_response_id": {"type": "string"},
+    "provider_status": {"enum": ["SUCCESS", "NOT_FOUND", "NOT_CHECKED", "TRANSIENT_ERROR", "PERMANENT_ERROR"]},
+    "company_legal_status_dadata": {"type": "string"},
+    "dadata_outcome_shadow": {"enum": ["PASS", "REVIEW", "FAIL"]}
+  },
+  "additionalProperties": true
+}

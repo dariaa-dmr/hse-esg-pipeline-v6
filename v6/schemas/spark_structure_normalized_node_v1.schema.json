@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"SPARK normalized structural node v1","type":"object",
+  "required":["normalized_node_key","normalized_relation_class","same_legal_entity","projection_eligibility","provenance"],
+  "properties":{
+    "normalized_node_key":{"type":"string","minLength":1},
+    "normalized_relation_class":{"enum":["REPRESENTATIVE_OFFICE","BRANCH","SEPARATE_SUBDIVISION","SUBDIVISION_OF_SUBDIVISION","SUBSIDIARY","COOWNER","UNKNOWN"]},
+    "same_legal_entity":{"enum":["SAME","DIFFERENT","REVIEW"]},
+    "projection_eligibility":{"enum":["AUTO_ELIGIBLE_CANDIDATE","NOT_TARGET_COMPANY_LOCATION","MANUAL_REVIEW_REQUIRED"]},
+    "provenance":{"type":"array","minItems":1}
+  },"additionalProperties":true
+}

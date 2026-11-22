@@ -1,0 +1,20 @@
+{
+  "policy_id": "GEO_SEMANTIC_RESOLUTION_SHADOW_V1",
+  "mode": "shadow",
+  "gating": false,
+  "network_enabled": false,
+  "source_role_claims_are_direct_evidence": true,
+  "dadata_legal_address_supports_registration": true,
+  "dadata_legal_address_supports_headquarters": false,
+  "dadata_legal_address_supports_operation": false,
+  "coordinates_create_roles": false,
+  "infer_headquarters_from_registration": false,
+  "infer_operation_from_registration": false,
+  "infer_region_from_inn": false,
+  "allow_multiple_operation_locations": true,
+  "registration_conflict_blocks_selection": true,
+  "headquarters_conflict_blocks_selection": true,
+  "unknown_is_preserved": true,
+  "write_final_facts": false,
+  "routing_changes": false
+}

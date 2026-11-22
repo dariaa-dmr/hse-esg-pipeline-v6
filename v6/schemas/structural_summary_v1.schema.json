@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hse_esg.structural_summary.v1",
+  "type": "object",
+  "required": ["policy_id", "mode", "gating", "records", "parser_outcomes", "shadow_outcomes", "finding_severities", "finding_rules", "source_header"],
+  "properties": {
+    "policy_id": {"const": "STRUCTURAL_SHADOW_V1"},
+    "mode": {"const": "shadow"},
+    "gating": {"const": false},
+    "records": {"type": "integer", "minimum": 0},
+    "parser_outcomes": {"type": "object"},
+    "shadow_outcomes": {
+      "type": "object",
+      "required": ["PASS", "REVIEW", "FAIL"],
+      "properties": {
+        "PASS": {"type": "integer", "minimum": 0},
+        "REVIEW": {"type": "integer", "minimum": 0},
+        "FAIL": {"type": "integer", "minimum": 0}
+      }
+    },
+    "finding_severities": {"type": "object"},
+    "finding_rules": {"type": "object"},
+    "source_header": {"$ref": "structural_header_assessment_v1.schema.json"}
+  },
+  "additionalProperties": true
+}

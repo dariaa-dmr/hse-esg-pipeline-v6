@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"GEO Verified Candidate Snapshot row v1","type":"object",
+  "required":["geo_verified_candidate_id","company_candidate_id","semantic_role","candidate_status","verification_scope","approval_status","phase10_policy_id"],
+  "properties":{
+    "geo_verified_candidate_id":{"type":"string","pattern":"^GVCS_"},
+    "semantic_role":{"enum":["REGISTRATION","HEADQUARTERS","OPERATION"]},
+    "verification_scope":{"enum":["REGION","LEGAL_ADDRESS"]},
+    "approval_status":{"const":"CANDIDATE_ONLY"},
+    "phase10_policy_id":{"const":"SPARK_GEO_EVIDENCE_COMPLETION_V1"}
+  },"additionalProperties":true
+}

@@ -1,0 +1,18 @@
+{
+  "policy_id": "GEO_EVIDENCE_SHADOW_V1",
+  "mode": "shadow",
+  "gating": false,
+  "network_enabled": false,
+  "infer_headquarters_from_registration": false,
+  "infer_operation_from_registration": false,
+  "infer_operation_from_inn": false,
+  "promote_legal_address_to_headquarters": false,
+  "promote_legal_address_to_operation": false,
+  "normalize_region_names": false,
+  "split_operation_values": false,
+  "deduplicate_dadata_evidence_by_company": true,
+  "deduplicate_source_evidence": false,
+  "unknown_is_not_false": true,
+  "empty_headquarters_means": "UNKNOWN",
+  "empty_operation_means": "UNKNOWN"
+}

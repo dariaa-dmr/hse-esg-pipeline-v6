@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "target_year",
+    "stage_status",
+    "counts",
+    "quality_checks",
+    "verified_fact_writes",
+    "geo_writes",
+    "size_decision_writes",
+    "budibase_writes",
+    "network_calls"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "RFSD_REVENUE_OBSERVATION_V1"
+    },
+    "target_year": {
+      "type": "integer"
+    },
+    "stage_status": {
+      "enum": [
+        "SUCCEEDED",
+        "SUCCEEDED_WITH_REVIEW",
+        "FAILED"
+      ]
+    },
+    "counts": {
+      "type": "object"
+    },
+    "quality_checks": {
+      "type": "object"
+    },
+    "verified_fact_writes": {
+      "const": 0
+    },
+    "geo_writes": {
+      "const": 0
+    },
+    "size_decision_writes": {
+      "const": 0
+    },
+    "budibase_writes": {
+      "const": 0
+    },
+    "network_calls": {
+      "const": 0
+    }
+  },
+  "additionalProperties": true
+}

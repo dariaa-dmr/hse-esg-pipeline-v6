@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hse_esg.geo_location_candidate.v1",
+  "type": "object",
+  "required": ["location_candidate_id","company_candidate_id","candidate_type","precision","normalization_status","coordinate_status"],
+  "properties": {
+    "location_candidate_id": {"type":"string","pattern":"^LOCC_"},
+    "company_candidate_id": {"type":"string"},
+    "candidate_type": {"enum":["REGION","LEGAL_ADDRESS"]},
+    "precision": {"enum":["REGION","ADDRESS"]},
+    "country": {"type":"string"},
+    "region_code": {"type":"string"},
+    "normalized_region": {"type":"string"},
+    "federal_district": {"type":"string"},
+    "normalized_address": {"type":"string"},
+    "latitude": {"type":"string"},
+    "longitude": {"type":"string"},
+    "coordinate_provider": {"type":"string"},
+    "normalization_status": {"type":"string"},
+    "coordinate_status": {"type":"string"},
+    "dadata_response_id": {"type":"string"}
+  },
+  "additionalProperties": false
+}

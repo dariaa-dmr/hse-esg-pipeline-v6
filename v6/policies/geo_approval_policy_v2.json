@@ -1,0 +1,32 @@
+{
+  "policy_id": "GEO_APPROVAL_POLICY_V2",
+  "source_registry_version": "GEO_SOURCE_REGISTRY_V2",
+  "mode": "shadow",
+  "gating": false,
+  "verified_source_alone_sufficient": true,
+  "second_verified_source_required": false,
+  "verified_conflict_requires_manual": true,
+  "unverified_only_requires_manual_verification": true,
+  "unknown_is_preserved": true,
+  "multiple_operation_locations_allowed": true,
+  "registration_is_singular_current_fact": true,
+  "headquarters_is_singular_current_fact": true,
+  "operation_is_set_of_locations": true,
+  "evidence_type_role_capability_required": true,
+  "temporal_freshness_enabled": true,
+  "temporal_preference_order": [
+    "effective_date",
+    "source_update_date",
+    "source_publication_date"
+  ],
+  "retrieved_at_is_not_effective_date": true,
+  "temporal_tie_requires_manual": true,
+  "unresolved_verified_conflict_requires_manual": true,
+  "final_fact_writes": false,
+  "budibase_writes": false,
+  "routing_changes": false,
+  "network_enabled": false,
+  "description_consumption_enabled": false,
+  "description_requires_approved_geo": true,
+  "notes": "V2 preserves Phase11 approval semantics while authorizing roles at (provider, evidence_type) granularity. SPARK_LEGAL_ADDRESS can approve REGISTRATION only; SPARK_STRUCTURAL_OPERATION_LOCATION can approve OPERATION only. R1: every candidate requires its own nonempty, well-formed typed support matching its provider set. Invalid support blocks approval for the company-role group; no authority may be borrowed from a neighbouring candidate."
+}

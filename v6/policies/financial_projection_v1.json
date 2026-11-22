@@ -1,0 +1,8 @@
+{
+  "version": "FINANCIAL_PROJECTION_V1",
+  "latest_available": "LATEST_NONFUTURE_YEAR_THEN_VERIFIED_WITHIN_YEAR",
+  "latest_verified": "LATEST_NONFUTURE_VERIFIED_SPARK_YEAR",
+  "source_reported": "RETAIN_SEPARATELY_INCLUDING_REVIEW",
+  "conflict": "NO_ARBITRARY_WINNER",
+  "promotion": "NONE"
+}

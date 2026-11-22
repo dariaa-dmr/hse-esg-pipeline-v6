@@ -1,0 +1,36 @@
+{
+  "policy_id": "GEO_CANDIDATE_GATE_ADJUDICATION_V2",
+  "mode": "shadow",
+  "gating": false,
+  "candidate_gate": true,
+  "network_enabled": false,
+  "budibase_writes": false,
+  "routing_changes": false,
+  "write_final_facts": false,
+  "unknown_is_preserved": true,
+  "auto_resolve_conflicts": false,
+  "auto_promote_review": false,
+  "auto_fill_unknown": false,
+  "allow_multiple_operation_candidates": true,
+  "verified_source_priority_enabled": true,
+  "trusted_providers": [
+    "DADATA",
+    "SPARK"
+  ],
+  "unverified_providers": [
+    "SOURCE_RECORD"
+  ],
+  "unverified_source_auto_eligible": false,
+  "unverified_cannot_create_conflict_against_trusted": true,
+  "trusted_provider_conflict_requires_manual": true,
+  "unclassified_provider_requires_manual_verification": true,
+  "manual_actions": [
+    "SELECT_CANDIDATE",
+    "KEEP_UNKNOWN",
+    "DEFER"
+  ],
+  "description_consumption_enabled": false,
+  "description_requires_approved_geo": true,
+  "approved_geo_output_enabled": false,
+  "notes": "Phase09 V2 applies source trust before candidate eligibility. DADATA and SPARK are verified-tier providers. SOURCE_RECORD is retained for provenance but is not auto-eligible and cannot create a conflict against a verified fact. Conflicts among verified providers remain manual. Phase09 still creates only shadow candidates, never approved/final GEO facts."
+}

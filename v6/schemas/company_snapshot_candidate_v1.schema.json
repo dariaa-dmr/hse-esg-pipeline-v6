@@ -1,0 +1,196 @@
+{
+  "type": "object",
+  "properties": {
+    "contract_version": {
+      "const": "COMPANY_SNAPSHOT_CANDIDATE_V1"
+    },
+    "company_candidate_id": {
+      "type": "string"
+    },
+    "identity": {
+      "type": "object"
+    },
+    "target_year": {
+      "type": "integer"
+    },
+    "source_records": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "taxonomy_assignments": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "geography": {
+      "type": "object",
+      "properties": {
+        "REGISTRATION": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "APPROVED_SHADOW",
+                "UNKNOWN"
+              ]
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "status",
+            "facts"
+          ],
+          "additionalProperties": false
+        },
+        "HEADQUARTERS": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "APPROVED_SHADOW",
+                "UNKNOWN"
+              ]
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "status",
+            "facts"
+          ],
+          "additionalProperties": false
+        },
+        "OPERATION": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "APPROVED_SHADOW",
+                "UNKNOWN"
+              ]
+            },
+            "facts": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              }
+            }
+          },
+          "required": [
+            "status",
+            "facts"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "REGISTRATION",
+        "HEADQUARTERS",
+        "OPERATION"
+      ],
+      "additionalProperties": false
+    },
+    "revenue": {
+      "type": "object"
+    },
+    "employees": {
+      "type": "object"
+    },
+    "publication_status": {
+      "const": "CANDIDATE_ONLY"
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "input_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "artifact_id": {
+            "type": "string"
+          },
+          "artifact_type": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "required": [
+          "artifact_id",
+          "artifact_type",
+          "sha256"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "NOT_GENERATED"
+        },
+        "source_descriptions_preserved": {
+          "const": true
+        }
+      },
+      "required": [
+        "status",
+        "source_descriptions_preserved"
+      ],
+      "additionalProperties": false
+    },
+    "size_decision": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "const": "NOT_EVALUATED"
+        }
+      },
+      "required": [
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "snapshot_row_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "contract_version",
+    "company_candidate_id",
+    "identity",
+    "target_year",
+    "source_records",
+    "taxonomy_assignments",
+    "geography",
+    "revenue",
+    "employees",
+    "publication_status",
+    "blockers",
+    "input_artifacts",
+    "description",
+    "size_decision",
+    "snapshot_row_id"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "inn",
+    "company_candidate_id",
+    "reference_period",
+    "status",
+    "observation_count"
+  ],
+  "properties": {
+    "inn": {
+      "type": "string"
+    },
+    "company_candidate_id": {
+      "type": "string"
+    },
+    "reference_period": {
+      "type": "integer"
+    },
+    "status": {
+      "enum": [
+        "PRESENT",
+        "SOURCE_MISSING"
+      ]
+    },
+    "observation_count": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "additionalProperties": true
+}

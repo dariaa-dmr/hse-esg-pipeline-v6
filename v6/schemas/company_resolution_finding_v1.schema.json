@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CompanyResolutionFindingV1",
+  "type": "object",
+  "required": ["scope", "rule_id", "outcome", "message"],
+  "properties": {
+    "scope": {"enum": ["SOURCE_RECORD", "COMPANY_CANDIDATE"]},
+    "source_record_id": {"type": "string"},
+    "company_candidate_id": {"type": "string"},
+    "INN": {"type": "string"},
+    "rule_id": {"type": "string"},
+    "outcome": {"enum": ["PASS", "REVIEW", "FAIL"]},
+    "message": {"type": "string"}
+  },
+  "additionalProperties": false
+}

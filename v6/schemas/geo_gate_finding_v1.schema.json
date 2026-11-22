@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GEO Gate Finding row v1",
+  "type": "object",
+  "required": ["finding_id","company_candidate_id","semantic_role","severity","rule_id","message","details_json"],
+  "properties": {
+    "finding_id": {"type":"string","pattern":"^GGF_"},
+    "severity": {"enum":["INFO","REVIEW","FAIL"]},
+    "details_json": {"type":"string"}
+  },
+  "additionalProperties": true
+}

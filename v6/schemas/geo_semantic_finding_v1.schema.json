@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeoSemanticFindingV1",
+  "type": "object",
+  "required": ["finding_id", "company_candidate_id", "semantic_role", "severity", "rule_id", "message", "details_json"],
+  "properties": {"severity": {"enum": ["INFO", "REVIEW", "FAIL"]}},
+  "additionalProperties": true
+}
