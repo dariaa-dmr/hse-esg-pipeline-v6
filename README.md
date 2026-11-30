@@ -1,108 +1,71 @@
-# AI ESG Data Pipeline · Version 6
+# HSE ESG Pipeline V6
 
-**Evidence-aware company data engineering for ESG research.**
+Evidence-first processing and quality-controlled handoff for Russian company data.
 
-This repository presents **V6**, a research and engineering continuation of [AI ESG Data Pipeline](https://github.com/dariaa-dmr/ai-esg-data-pipeline). It develops the company-data workflow further: from collecting candidate records to verifying identity and sources, preserving provenance, interpreting geographical evidence, producing governed snapshots, and preparing data for downstream systems.
+> **Status:** Research/engineering candidate with locally verified offline functionality, source provenance and policy gates. **Not a production publication authorization.** The documentation below reflects the recorded November 2026 Windows RC HOLD and isolated V1–V9 integration checkpoints. The private repository's current HEAD was not available during preparation of this patch.
 
-> **Scope note:** V6 is maintained as a separate codebase. The relationship is a continuation of the research and workflow, not an assertion of shared APIs, interchangeable modules, or a backwards-compatible upgrade of the linked repository.
+## What the system does
 
-## Why V6?
+V6 is a **single** ETL pipeline: it registers source inputs, parses company records, checks identity and taxonomy, extracts evidence from supported sources (including SPARK, RFSD and DaData), applies policy gates, builds candidate snapshots and exposes inspectable artifacts to a local operator.
 
-Raw corporate data is often incomplete, contradictory, duplicated, or difficult to trace to an admissible source. V6 is designed to preserve that uncertainty rather than turn every extracted value into an authoritative fact.
+A value found in a document is **not automatically** an authorized fact. V6 records source, identity, evidence type, geographic role and review/hold reasons; publication is a separate activity.
 
-The central principle is **evidence before publication**. Candidate data, review decisions, approved facts and publishable artifacts have different meanings and different permission boundaries.
+## Start here
 
-## What the pipeline covers
+| For | Read |
+|---|---|
+| New readers | [What changed from legacy to V6](docs/UPGRADE_OVERVIEW.md) |
+| Architects/reviewers | [Architecture and control-gate diagrams](docs/ARCHITECTURE_FLOW.md) |
+| Quality assurance | [Evidence, tests and open restrictions](docs/CURRENT_STATUS_AND_EVIDENCE.md) |
+| Operators | [English documentation index](docs/ENGLISH_DOCS_INDEX.md) |
+| Local operator first run | [Windows quickstart](docs/en/QUICKSTART.md) and [provider setup](docs/en/LIVE_PROVIDERS_SETUP.md) |
+| Data consumers | [Native V6 core](v6/README.md) when present in the checkout |
 
-| Layer | Purpose |
-| --- | --- |
-| Cohort intake and identity | Register companies and preserve tax identifiers as identity keys. |
-| Parsing and structural checks | Validate source structures and preserve original evidence. |
-| Source and taxonomy checks | Link claims to sources and check sector/industry/subindustry references. |
-| Company resolution | Distinguish a verified legal entity from a similar name or unresolved match. |
-| Geographic evidence | Classify registration, headquarters and operations without silently merging their meanings. |
-| Semantic gates and review | Separate `VERIFIED`, `REVIEW` and `UNKNOWN` conditions. |
-| Snapshot and authorization | Build traceable candidate views while withholding unsupported facts. |
-| Description handoff | Use controlled, separately reviewed AI-generated text rather than treating generation as source evidence. |
-| Budibase handoff | Prepare validated outputs for a separately authorized loader; no implicit production write. |
+## Key changes
 
-### Conceptual data flow
+- Typed company identity and source-specific evidence, not unqualified scraped fields.
+- Provenance-aware decisions and quality gates; explicit `REVIEW`, `UNKNOWN` and `HOLD` states.
+- Distinct `REGISTRATION`, `OPERATION` and `HEADQUARTERS` geographic roles.
+- Candidate snapshots and a gated derived-description route.
+- A local React/TypeScript Control Center, FastAPI read-only API and operator CLI.
+- Immutable inputs, hashes, traceable retries and separate read-only handoff to downstream systems.
 
-```text
-Source files / company cohort
-           |
-           v
-Intake -> Parsing -> Structure & taxonomy checks
-           |
-           v
-Identity and source provenance -> GEO evidence -> Semantic review
-           |
-           v
-Candidate snapshot -> Authorization / quality gates
-           |
-           +----> Operator review and AI description handoff
-           |
-           +----> Guarded export and separate Budibase loader
+## At a glance: project evolution
+
+| Dimension | Earlier pipeline | V6 | Extended work (review-only where applicable) |
+|---|---|---|---|
+| Trust | Parsing + structural validation | Source evidence → policy → snapshot | ESGAIWEB candidate claims + human review |
+| Geography | Addresses and coordinates | Typed registration / operation / HQ roles | Separate GEO publication reconciliation |
+| Description | LLM narrative from structured rows | Authorized facts + deterministic validation | V1–V9 external/manual description handoff |
+| Database | Downstream handoff | No implicit write authorization | Separate GPH V3 and guarded offline staging |
+
+```mermaid
+flowchart LR
+  S[Source observations] --> V[Identity + evidence checks]
+  V --> P{Native policy gate}
+  P -->|Permitted| N[Candidate Snapshot]
+  P -->|Insufficient evidence| H[REVIEW / HOLD]
+  N --> D[Description authorization]
+  D --> R[Review-only handoff]
+  R -.-> B[Separate Budibase approval]
+  classDef warning fill:#fff3dc,stroke:#ac7a16,color:#4d3000
+  class H warning
 ```
 
-**This is an architectural overview, not a claim that every live provider or downstream publishing path is enabled in the checked-in source.**
+The full [version-to-version comparison](docs/UPGRADE_OVERVIEW.md) and [architecture diagrams](docs/ARCHITECTURE_FLOW.md) explain the scope and limits in detail.
 
-## Repository layout
+## Historical checkpoint and extension status
 
-```text
-app/               Local operator interface and read API
-v6/                Core pipeline code, policies, schemas and reference vocabularies
-scripts/           Local launcher, diagnostics and operator commands
-docs/              Architecture, lineage and operational documentation
-tests/             Automated checks
-requirements.txt   Python dependency specification
-```
+- Native Windows pre-scale RC HOLD is a **checkpoint**, not a blanket claim of live production readiness.
+- On a separate Windows test copy, ESGAIWEB patches V1–V8 passed 234 automated tests; V9 passed 18 more and a synthetic review-only scenario.
+- The seven-table DEV Budibase snapshot (32,707 rows) passed offline backup hash validation through the **separate** GPH V3 tools.
+- The accepted GPH Loader V3 does **not** authorize `company_description` updates; V9 cannot write to Budibase.
+- SPARK Finance/Staff raw observations remain quarantined pending source semantics approval. Unknown or inconsistent values must not silently become facts.
 
-The repository deliberately excludes private company datasets, credentials, live run outputs, local databases and other operating secrets.
+See the [full status matrix](docs/CURRENT_STATUS_AND_EVIDENCE.md). None of these test outcomes proves expert-verified GEO precision/recall, production writes, or publication of descriptions.
 
-## Local quick start
+## Reproducibility and safety
 
-Requirements for the recorded launcher baseline: **Python 3.11+** and **Node.js 20.19+**. Network access may be needed during dependency installation; no live company collection is implied by installation.
+Use the exact instructions corresponding to your checked-out checkpoint. Do not copy provider credentials, runtime vaults, private source packages or licensed XML into public repositories. Historical Russian runbooks/reports should be treated as dated evidence, not silently rewritten as current release status.
 
-```bash
-python scripts/start.py --setup
-python scripts/start.py
-```
-
-Local UI: `http://127.0.0.1:5173`
-Local read API: `http://127.0.0.1:8000/docs`
-
-Run read-only diagnostics and local exercises using the commands supported by the checked-out version:
-
-```bash
-python scripts/control.py verify
-python scripts/control.py diagnostics
-python scripts/control.py inspect
-python scripts/control.py e2e
-```
-
-The `e2e` operator exercise is **synthetic**; it does not constitute a real end-to-end bulk cohort run. See [Operations](docs/OPERATIONS.md) and check the installed version before running commands against any source package.
-
-## Validation and release status
-
-**Checkpoint: 25 November 2026.** The local Budibase loader acceptance exercise completed successfully on a fully isolated instance: 7 tables, 7 synthetic records, 6 verified relationship pairs, one controlled UPDATE and a no-change replay. This establishes **local adapter compatibility**, not live DEV/PROD authorization or universal UPSERT readiness.
-
-Other evidence and unresolved gates are recorded in [Project status](PROJECT_STATUS.md) and [Local validation](docs/LOCAL_VALIDATION.md).
-
-> **No production publication is authorized by this README.** Unreviewed GEO, disputed finance/staff semantics and unverified generated descriptions must not be promoted to facts or written into a production database.
-
-## Documentation
-
-- [Project lineage](docs/PROJECT_LINEAGE.md) — how V6 extends the original project conceptually.
-- [Architecture](docs/ARCHITECTURE.md) — actual code boundaries and data flow.
-- [Operations](docs/OPERATIONS.md) — local startup and validation workflow.
-- [Local validation](docs/LOCAL_VALIDATION.md) — completed synthetic tests and remaining limits.
-- [Safety and provenance](docs/SAFETY_AND_PROVENANCE.md) — interpretation and publishing constraints.
-- [Project status](PROJECT_STATUS.md) — current checkpoint and remaining blockers.
-
-Older localized operator notes and historical evidence may remain in their original language for auditability; they are not silently rewritten or replaced by this English overview.
-
-## Related project
-
-**Previous chapter:** [AI ESG Data Pipeline](https://github.com/dariaa-dmr/ai-esg-data-pipeline)
-**This chapter:** V6 — evidence policy, semantic validation, snapshots, governance and controlled handoffs.
+This English documentation patch does **not** modify pipeline code, policies, schemas, provider configurations or databases.
